@@ -1,0 +1,9 @@
+[submodule "ROGFn"]
+	path = ROGFn
+	url = https://github.com/arloor/ROGFn.git
+[submodule "DisplayRecover"]
+	path = DisplayRecover
+	url = https://github.com/arloor/DisplayRecover.git
+[submodule "DellAudio"]
+	path = DellAudio
+	url = https://github.com/arloor/DellAudio.git
